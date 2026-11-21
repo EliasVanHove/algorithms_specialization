@@ -10,6 +10,11 @@ int main(){
     std::string number_string1 = to_string(n1);
     std::cout<<"vector to string"<<'\n'<<std::endl;
     std::cout<<number_string1<<'\n'<<std::endl;
+
+    std::string number_string2 = to_string(n2);
+    std::cout<<"vector to string"<<'\n'<<std::endl;
+    std::cout<<number_string2<<'\n'<<std::endl;
+
     BigNum sum = add(n1, n2);
     std::string sum_string = to_string(sum);
     std::cout<<"sum to string successful"<<'\n'<<std::endl;
@@ -18,6 +23,14 @@ int main(){
     std::string mult_string = to_string(mult);
     std::cout<<mult_string<<std::endl;
     std::cout<<"multiplication successful"<<'\n'<<std::endl;
+
+    BigNum subs = substract(n1, n2);
+    std::string subs_string = to_string(subs);
+    std::cout<<"substraction holds "<< subs_string <<'\n'<<std::endl;
+
+    BigNum res = karatsuba(n1, n2);
+    sum_string = to_string(res);
+    std::cout<<"result is "<< sum_string <<'\n'<<std::endl;
 
     return 0;
 }
